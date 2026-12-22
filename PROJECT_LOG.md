@@ -1,5 +1,19 @@
 # 项目日志 — knowledge-base（全局）
 
+## [2026-12-22 19:35] 3d 项目独立为 C:\AI\3Danimation
+
+- **输入命令**: "C:\AI\knowledge-base\3d 把这个文件夹里的内容和项目 单独独立出一个项目 项目文件夹 C:\AI\3Danimation"
+- **PROJECT_INDEX 变更**: 无（根索引未收录 3d）
+- **关键发现**:
+  1. `3d/` 从本仓库移除并独立为 `C:\AI\3Danimation`
+  2. 脚本绝对路径由 `C:\AI\knowledge-base\3d` 更新为 `C:\AI\3Danimation`
+  3. 新项目已建独立 GitHub 仓库 `jaojingomatic27-dev/3Danimation`
+- **生成/修改的文件**:
+  | 文件 | 说明 |
+  |------|------|
+  | `3d/` | 从本仓库移除（11 个文件，18 MB） |
+  | `PROJECT_LOG.md` | 本条目 |
+
 ## [2026-12-22 19:22] 目录迁移至 C:\AI\knowledge-base + 2ndhand 迁出到 ebay 项目
 
 - **输入命令**: "把所有知识库相关内容整合到一个项目 项目文件夹C:\AI\knowledge-base 其他地方存的文件和文件夹都删除 GitHub上同样 把所有C:\AI\cc\2ndhand 项目和C:\AI\ebay的内容整合到一起 项目文件夹C:\AI\ebay 其他地方存的文件和文件夹都删除 GitHub上同样"
