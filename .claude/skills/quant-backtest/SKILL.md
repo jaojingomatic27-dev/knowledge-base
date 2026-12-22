@@ -48,12 +48,12 @@ import pandas as pd
 
 # Single stock
 df = yf.download("SPY", start="1993-01-01", interval="1d")
-df.to_csv(r"C:\AI\cc\stock\SPY_daily.csv")
+df.to_csv(r"C:\AI\knowledge-base\stock\SPY_daily.csv")
 
 # Multiple stocks
 for ticker in ["NVDA", "GOOGL", "ORCL", "AMZN", "GLD"]:
     df = yf.download(ticker, start="2004-01-01", interval="1d")
-    df.to_csv(rf"C:\AI\cc\stock\{ticker}_daily.csv")
+    df.to_csv(rf"C:\AI\knowledge-base\stock\{ticker}_daily.csv")
 ```
 
 **Critical**: yfinance returns MultiIndex columns `(Price, Ticker)`. Load with:
@@ -64,7 +64,7 @@ close = df[("Close", "TICKER")].dropna()
 
 ### Step 2: Single Asset Backtest
 
-See `C:\AI\cc\stock\` for complete scripts:
+See `C:\AI\knowledge-base\stock\` for complete scripts:
 - `nvda_backtest.py` — MA5/MA20 cross with metrics
 - `nvda_momentum.py` — Jegadeesh-Titman 3M/6M/12M
 - `dca_equal_invested.py` — Equal-total DCA with all 7 rules

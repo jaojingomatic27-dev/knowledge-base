@@ -3,7 +3,7 @@
 import os
 from playwright.sync_api import sync_playwright
 
-html_dir = r"C:\AI\cc\pvinverter\output"
+html_dir = r"C:\AI\knowledge-base\pvinverter\output"
 files = {
     "_cheatsheet1.html": "solution_engineer_cheatsheet.png",
     "_cheatsheet2.html": "sales_vs_presales_cheatsheet.png",

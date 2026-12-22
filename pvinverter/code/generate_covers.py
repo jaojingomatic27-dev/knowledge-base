@@ -4,7 +4,7 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
 
-OUT = r"C:\AI\cc\pvinverter\output\covers"
+OUT = r"C:\AI\knowledge-base\pvinverter\output\covers"
 os.makedirs(OUT, exist_ok=True)
 
 W, H = 1080, 1440

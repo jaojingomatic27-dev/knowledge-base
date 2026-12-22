@@ -5,7 +5,7 @@
 import struct
 import numpy as np
 
-HOOK_PATH = r"C:\AI\cc\3d\input\hook.stl"
+HOOK_PATH = r"C:\AI\knowledge-base\3d\input\hook.stl"
 
 with open(HOOK_PATH, "rb") as f:
     f.read(80)  # header

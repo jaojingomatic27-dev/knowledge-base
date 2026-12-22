@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-with open(r"C:\AI\cc\CLAUDE.md", "r", encoding="utf-8") as f:
+with open(r"C:\AI\knowledge-base\CLAUDE.md", "r", encoding="utf-8") as f:
     old = f.read()
 
 new_rules = """
@@ -7,6 +7,6 @@ new_rules = """
 12. **中文文本写入**：含中文的文本文件（markdown、日志等）**禁止**用 PowerShell 的 `Set-Content`/`Out-File` 写入（UTF-8 编码在管道传递中会损坏）。必须用 Python `open(path, "w", encoding="utf-8")` 写入。原因：PowerShell 5.1 对管道中含中文变量的编码处理有 bug，输出文件会产生乱码。
 """
 
-with open(r"C:\AI\cc\CLAUDE.md", "w", encoding="utf-8") as f:
+with open(r"C:\AI\knowledge-base\CLAUDE.md", "w", encoding="utf-8") as f:
     f.write(old.rstrip() + new_rules)
 print("CLAUDE.md updated OK")

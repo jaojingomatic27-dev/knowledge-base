@@ -8,8 +8,8 @@ import struct
 import numpy as np
 import os
 
-HOOK_PATH = r"C:\AI\cc\3d\input\hook.stl"
-OUTPUT_PATH = r"C:\AI\cc\3d\data\hook_with_box.stl"
+HOOK_PATH = r"C:\AI\knowledge-base\3d\input\hook.stl"
+OUTPUT_PATH = r"C:\AI\knowledge-base\3d\data\hook_with_box.stl"
 
 # ── 盒子参数 (mm) ──
 BOX_L = 200.0   # X 方向 (长)

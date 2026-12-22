@@ -26,7 +26,7 @@ cards_raw = [
 print("Total company records parsed: " + str(len(cards_raw)))
 
 # Write structured output
-out_path = r"C:\AI\cc\pvinverter\data\intersolar_2026_contacts_analysis.md"
+out_path = r"C:\AI\knowledge-base\pvinverter\data\intersolar_2026_contacts_analysis.md"
 with open(out_path, "w", encoding="utf-8") as f:
     f.write("""# Intersolar Europe 2026 — 名片联系人整理与分析
 

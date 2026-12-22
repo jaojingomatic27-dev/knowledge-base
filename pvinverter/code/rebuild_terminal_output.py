@@ -4,7 +4,7 @@
 import os
 from datetime import datetime
 
-base = r"C:\AI\cc\pvinverter"
+base = r"C:\AI\knowledge-base\pvinverter"
 data = os.path.join(base, "data")
 term = os.path.join(base, "terminal")
 os.makedirs(term, exist_ok=True)

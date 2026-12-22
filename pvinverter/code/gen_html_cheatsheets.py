@@ -4,7 +4,7 @@
 import os
 import subprocess
 
-OUT = r"C:\AI\cc\pvinverter\output"
+OUT = r"C:\AI\knowledge-base\pvinverter\output"
 
 def write_html(path, html):
     with open(path, "w", encoding="utf-8") as f:

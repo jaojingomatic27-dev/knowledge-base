@@ -10,7 +10,7 @@ def ff(size, bold=False):
     p = FONT_BOLD if bold else FONT_REG
     return ImageFont.truetype(p, size) if os.path.exists(p) else ImageFont.load_default()
 
-OUT = r"C:\AI\cc\pvinverter\output\covers\notes_pillow"
+OUT = r"C:\AI\knowledge-base\pvinverter\output\covers\notes_pillow"
 os.makedirs(OUT, exist_ok=True)
 W, H = 1080, 1440
 

@@ -15,7 +15,7 @@ N_THETA = 80             # 半圆角度分段数
 N_Z = 20                 # 长度方向分段数
 N_R = 6                  # 端面径向分段数
 
-OUTPUT_PATH = r"C:\AI\cc\3d\data\half_pipe.stl"
+OUTPUT_PATH = r"C:\AI\knowledge-base\3d\data\half_pipe.stl"
 
 
 def generate_half_pipe_stl():

@@ -71,6 +71,6 @@ d.text((W//2, y), "RWE会要求你用MATLAB做并网仿真+附FGH独立测试报
 d.text((W//2, H-100), "文件: data/sales_vs_presales_vs_solution_engineer.md", fill="#cccccc", font=ff(22), anchor="ma")
 d.text((W//2, H-60), "#储能出海 #售前 #销售 #方案工程师 #德国招聘", fill="#cccccc", font=ff(22), anchor="ma")
 
-path = r"C:\AI\cc\pvinverter\output\sales_vs_presales_cheatsheet.png"
+path = r"C:\AI\knowledge-base\pvinverter\output\sales_vs_presales_cheatsheet.png"
 img.save(path)
 print("OK: " + path)

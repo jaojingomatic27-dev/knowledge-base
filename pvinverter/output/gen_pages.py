@@ -5,7 +5,7 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-OUT_DIR = r"C:\AI\cc\pvinverter\output"
+OUT_DIR = r"C:\AI\knowledge-base\pvinverter\output"
 W, H = 1080, 1440  # 3:4
 PADDING_L = 60
 PADDING_R = 60

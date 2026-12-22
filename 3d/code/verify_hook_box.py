@@ -5,7 +5,7 @@
 import struct
 import numpy as np
 
-PATH = r"C:\AI\cc\3d\data\hook_with_box.stl"
+PATH = r"C:\AI\knowledge-base\3d\data\hook_with_box.stl"
 
 with open(PATH, "rb") as f:
     f.read(80)

@@ -1,11 +1,11 @@
 # CLAUDE.md — mail 项目
 
-本文件补充 `C:\AI\cc\CLAUDE.md` 全局规则，提供 mail 项目专用知识。
+本文件补充 `C:\AI\knowledge-base\CLAUDE.md` 全局规则，提供 mail 项目专用知识。
 
 ## Gmail IMAP 连接
 
 - **邮箱**: `jaojingomatic27@googlemail.com`
-- **密码**: 从 `C:\AI\cc\account.txt` 读取（应用专用密码，非邮箱登录密码）
+- **密码**: 从 `C:\AI\knowledge-base\account.txt` 读取（应用专用密码，非邮箱登录密码）
 - **IMAP**: `imap.gmail.com:993`, SSL
 - **必需**: Gmail 须开启两步验证 + 生成「邮件」应用专用密码。普通密码已失效。
 

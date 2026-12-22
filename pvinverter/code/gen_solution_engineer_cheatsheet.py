@@ -67,6 +67,6 @@ for title, items in sections:
 d.text((W//2, H-100), "底线：与客户直接沟通的技术角色，必须在德国本地", fill="#e74c3c", font=ff(32, True), anchor="ma")
 d.text((W//2, H-55), "#储能出海 #技术方案 #售前工程师 #德国招聘", fill="#cccccc", font=ff(24), anchor="ma")
 
-path = r"C:\AI\cc\pvinverter\output\solution_engineer_cheatsheet.png"
+path = r"C:\AI\knowledge-base\pvinverter\output\solution_engineer_cheatsheet.png"
 img.save(path)
 print("OK: " + path)
